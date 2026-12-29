@@ -24,6 +24,11 @@
 
 <p align="center"><sub>Alex Example is made up, and so is the CV that comes with the project.</sub></p>
 
+<p align="center">
+  <a href="https://mariowork.github.io/cv-editor/"><strong>Try the live demo</strong></a><br />
+  With a sample CV. Saving and the one-click PDF only work when you run it yourself.
+</p>
+
 ---
 
 ## Contents

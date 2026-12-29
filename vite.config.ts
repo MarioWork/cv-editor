@@ -21,6 +21,8 @@ const alias = {
 };
 
 export default defineConfig({
+  // GitHub Pages serves the demo under /cv-editor/.
+  base: process.env.VITE_PROJECT_PATH ?? '/',
   plugins: [
     react(),
     // React Compiler: components and hooks are memoized at build time, so no manual useMemo/useCallback.
