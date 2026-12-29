@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "style": {
+    "sidebarFont": "Lato, sans-serif",
+    "mainFont": "Lato, sans-serif",
+    "sidebarBg": "#24282e",
+    "sidebarText": "#ffffff",
+    "accent": "#24282e",
+    "tagText": "#ffffff",
+    "textColor": "#2a2a2a",
+    "fontScale": 100,
+    "showPhoto": true,
+    "photoSize": 80
+  },
+  "cv": {
+    "photo": "default:photo",
+    "infoTitle": "Info",
+    "info": [
+      {
+        "id": "d0",
+        "label": "Name",
+        "value": "Alex Example",
+        "link": "",
+        "visible": true
+      },
+      {
+        "id": "d1",
+        "label": "Email",
+        "value": "alex@example.com",
+        "link": "mailto:alex@example.com",
+        "visible": true
+      },
+      {
+        "id": "d2",
+        "label": "Phone",
+        "value": "+00 000 000 000",
+        "link": "",
+        "visible": true
+      },
+      {
+        "id": "d3",
+        "label": "Location",
+        "value": "Sampletown",
+        "link": "",
+        "visible": true
+      }
+    ],
+    "socialTitle": "Social",
+    "social": [
+      {
+        "id": "d4",
+        "network": "website",
+        "label": "alex.example.com",
+        "url": "https://alex.example.com",
+        "visible": true
+      },
+      {
+        "id": "d5",
+        "network": "github",
+        "label": "github.com/example",
+        "url": "https://github.com/example",
+        "visible": true
+      }
+    ],
+    "sections": [
+      {
+        "id": "d6",
+        "kind": "text",
+        "title": "Profile",
+        "visible": true,
+        "text": "Frontend Developer (React, TypeScript) who likes small, well-tested interfaces. I care about accessibility, clear names and shipping often. Happiest when a design system and a real user meet in the middle."
+      },
+      {
+        "id": "d7",
+        "kind": "timeline",
+        "title": "Work Experience",
+        "visible": true,
+        "items": [
+          {
+            "id": "d8",
+            "period": "Mar 2024 – Present",
+            "title": "Frontend Developer",
+            "subtitle": "Example Studio (Remote)",
+            "details": "• Built the shared component library used by four sample products\n• Moved the test suite to Vitest and halved its running time\nReact · TypeScript · Vite · Vitest"
+          },
+          {
+            "id": "d9",
+            "period": "Jan 2021 – Feb 2024",
+            "title": "Web Developer",
+            "subtitle": "Placeholder & Sons (Sampletown)",
+            "details": "• Rebuilt the online shop with an accessible checkout\n• Introduced code reviews and a weekly release\nReact · Node.js · PostgreSQL"
+          },
+          {
+            "id": "d10",
+            "period": "Sep 2019 – Dec 2020",
+            "title": "Junior Developer",
+            "subtitle": "Demo Labs (Sampletown)",
+            "details": "• Shipped landing pages and email templates for sample clients\nHTML · CSS · JavaScript"
+          }
+        ]
+      },
+      {
+        "id": "d11",
+        "kind": "timeline",
+        "title": "Education",
+        "visible": true,
+        "items": [
+          {
+            "id": "d12",
+            "period": "2016 – 2019",
+            "title": "Computer Science",
+            "subtitle": "University of Sampletown",
+            "details": ""
+          },
+          {
+            "id": "d13",
+            "period": "2015",
+            "title": "Web Development Course",
+            "subtitle": "Example Academy",
+            "details": ""
+          }
+        ]
+      },
+      {
+        "id": "d14",
+        "kind": "tags",
+        "title": "Skills",
+        "visible": true,
+        "roundness": 25,
+        "tags": [
+          {
+            "id": "d15",
+            "name": "React"
+          },
+          {
+            "id": "d16",
+            "name": "TypeScript"
+          },
+          {
+            "id": "d17",
+            "name": "CSS"
+          },
+          {
+            "id": "d18",
+            "name": "Accessibility"
+          },
+          {
+            "id": "d19",
+            "name": "Vitest"
+          },
+          {
+            "id": "d20",
+            "name": "Playwright"
+          },
+          {
+            "id": "d21",
+            "name": "Node.js"
+          },
+          {
+            "id": "d22",
+            "name": "PostgreSQL"
+          },
+          {
+            "id": "d23",
+            "name": "Vite"
+          },
+          {
+            "id": "d24",
+            "name": "Git"
+          },
+          {
+            "id": "d25",
+            "name": "Figma"
+          }
+        ]
+      },
+      {
+        "id": "d26",
+        "kind": "timeline",
+        "title": "Languages",
+        "visible": true,
+        "column": "side",
+        "items": [
+          {
+            "id": "d27",
+            "period": "",
+            "title": "English",
+            "subtitle": "Native",
+            "details": ""
+          },
+          {
+            "id": "d28",
+            "period": "",
+            "title": "Portuguese",
+            "subtitle": "B2",
+            "details": ""
+          }
+        ]
+      }
+    ]
+  }
+}

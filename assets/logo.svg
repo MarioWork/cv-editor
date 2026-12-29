@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="A CV page">
+  <rect x="18" y="6" width="60" height="84" rx="6" fill="#ffffff" stroke="#24282e" stroke-width="3" />
+  <path d="M24 6h14v84H24a6 6 0 0 1-6-6V12a6 6 0 0 1 6-6Z" fill="#24282e" />
+  <circle cx="28.5" cy="20" r="5.5" fill="#5b8cff" />
+  <path d="M23.5 34h10M23.5 41h10M23.5 48h7" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M46 20h24" stroke="#5b8cff" stroke-width="4" stroke-linecap="round" />
+  <path d="M46 31h24M46 39h24M46 47h16M46 62h24M46 70h24M46 78h11" stroke="#24282e" stroke-width="2.5" stroke-linecap="round" />
+</svg>
