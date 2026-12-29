@@ -190,3 +190,7 @@ yarn lint && yarn build && yarn test
 ```
 
 The structure and coding rules are in [`CLAUDE.md`](CLAUDE.md).
+
+## License
+
+[MIT](LICENSE)
